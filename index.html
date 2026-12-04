@@ -408,7 +408,7 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--m
         </tbody>
       </table>
     </div>
-    <p class="note">In our ablation the gain comes from truncating to the shared low-rank subspace, which acts as a form of regularisation.</p>
+    <p class="note">In our ablation, static variants at the same rank match LoRASpace, so the quality gain does not depend on the shared subspace. The subspace is what lets one precomputation serve every combination in both modes.</p>
     <figure class="figure-card" style="max-width:680px; margin-left:auto; margin-right:auto">
       <img src="static/img/speed_pool_c.webp" alt="Per-image time against number of active LoRAs" width="1439" height="856" loading="lazy">
     </figure>
